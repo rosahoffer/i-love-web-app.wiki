@@ -30,7 +30,7 @@ In de ontwerpfase begon ik met het schetsen van mijn web-app op papier, beginnen
 
 Na het schetsen op papier werkte ik mijn ontwerpen uit in Figma. Hier keek ik naar het kleurenpalet, de typografie en vormgeving van alle pagina's.
 
-- [Figma ontwerpen:
+- Figma ontwerpen
 
 <img width="800" alt="Schermafbeelding 2023-11-20 om 15 58 07" src="https://github.com/rosahoffer/i-love-web-app/assets/112861375/c406a4a2-8491-4643-9fc1-3871e13e5ff3">
 
