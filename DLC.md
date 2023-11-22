@@ -10,7 +10,7 @@ Aangezien we al met SvelteKit werken, wilde ik een ander framework leren. Na pre
 
 **Schetsen**
 
-In de ontwerpfase begon ik met het schetsen van mijn web-app op papier, beginnend met de homepagina en gaand naar een overzichtspagina. Ik maakte ook een snelle, simpele schets van een detailpagina.
+In de ontwerpfase begon ik met het schetsen van mijn web-app op papier, beginnend met de homepagina en doorgaand naar een overzichtspagina. Ik maakte ook een snelle, simpele schets van een detailpagina.
 
 - Homepagina "I Love Web" 
 
