@@ -2,7 +2,7 @@
 
 Voor de leertaak "i-love-web-app" begon ik met het zoeken van inspiratie op Dribbble. Dit leverde ideeën op voor mijn blogcontent, zoals het zelf posten van een blog. Deze toevoeging vond ik waardevol omdat het mijn ervaring met een headless CMS vergroot.
 
-**Keuze techstack**
+**Keuze Techstack**
 
 Aangezien we al met SvelteKit werken, wilde ik een ander framework leren. Na presentaties bij "justify-your-tech-stack" koos ik voor Nuxt, geïnspireerd door Tolga's presentatie en zijn codevoorbeelden. Als headless CMS koos ik voor Prismic. 
 
