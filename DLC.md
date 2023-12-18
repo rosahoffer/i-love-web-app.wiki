@@ -4,7 +4,7 @@ Voor de leertaak "i-love-web-app" begon ik met het zoeken van inspiratie op Drib
 
 **Keuze Techstack**
 
-Aangezien we al met SvelteKit werken, wilde ik een ander framework leren. Na presentaties bij "justify-your-tech-stack" koos ik voor Nuxt, geïnspireerd door Tolga's presentatie en zijn codevoorbeelden. Als headless CMS koos ik voor Prismic. 
+Aangezien we al met SvelteKit werken, wilde ik een ander framework leren. Na presentaties bij "justify-your-tech-stack" koos ik voor Nuxt, geïnspireerd door Tolga's presentatie en zijn codevoorbeelden. Als headless CMS koos ik voor Hygraph. 
 
 ## Ontwerpen
 
