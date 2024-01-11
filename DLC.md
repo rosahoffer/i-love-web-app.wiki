@@ -85,7 +85,7 @@ Hieronder vind je de HTML-code van mijn grid-layout:
 .separator-contain { grid-area: 3 / 2 / 4 / 3; }
 .create-blog-button { grid-area: 1 / 2 / 3 / 3; }
 ```
-_Benieuwd naar het eindresultaat? Bekijk [hier](https://i-love-web-app-gamma.vercel.app/](https://i-love-web-app-gamma.vercel.app/) de homepage.
+_Benieuwd naar het eindresultaat? Bekijk [hier](https://i-love-web-app-gamma.vercel.app/) de homepage.
 
 **Delen met Ralph**
 
