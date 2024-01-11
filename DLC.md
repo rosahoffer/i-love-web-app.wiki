@@ -50,6 +50,51 @@ Om het makkelijker te maken in de bouwfase maakte ik breakdownschetsen van mijn 
 
 ## Bouwen
 
+Natuurlijk, hier is de herziene tekst in Markdown met subkopjes:
+
+---
+
+## Blog Website Bouwfase
+
+Voor de ontwikkeling van de homepage van mijn blogwebsite moest ik gebruikmaken van een grid-layout, iets wat nieuw voor me was. Ik had altijd gewerkt met `display: flex`. Om hiermee om te gaan, ging ik op zoek op internet naar de beste aanpak. Tijdens mijn zoektocht ontdekte ik een handige website genaamd [CSS Grid Generator](https://cssgrid-generator.netlify.app/). Hier kon ik mijn homepage naar wens indelen, en de bijbehorende code werd automatisch gegenereerd.
+
+### Figma Ontwerp
+
+In mijn Figma-ontwerp heb ik een grid-layout schets gemaakt. Hieronder zie je een voorbeeld:
+
+![Voorbeeld](Image.png)
+
+Deze schets diende als een nuttig hulpmiddel om te begrijpen wat ik nodig had voor mijn grid-layout.
+
+### HTML Code
+
+Hieronder vind je de HTML-code van mijn grid-layout:
+
+```css
+.grid-contain {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    grid-template-rows: repeat(2, 0.5fr) 0.2fr 1fr;
+    grid-column-gap: 20px;
+    grid-row-gap: 0px;
+}
+
+.heading-title-contain { grid-area: 1 / 1 / 2 / 2; }
+.blog-post { grid-area: 2 / 1 / 5 / 2; }
+.button-all-posts-contain { grid-area: 4 / 2 / 5 / 3; }
+.separator-contain { grid-area: 3 / 2 / 4 / 3; }
+.create-blog-button { grid-area: 1 / 2 / 3 / 3; }
+```
+_Benieuwd naar het eindresultaat? Bekijk [hier](https://i-love-web-app-gamma.vercel.app/](https://i-love-web-app-gamma.vercel.app/) de homepage.
+
+**Delen met Ralph**
+
+Ik vond deze website zo handig dat ik het deelde met mijn klasgenoot, Ralph. Ik zei: "Hey, heb je dit gezien? Het werkt geweldig als je een aangepaste grid-layout wilt bouwen! Je deelt gewoon je lay-out in, en vervolgens genereert het de benodigde code. Echt handig!" Ralph vond dit ook erg nuttig en gaf me meteen een tip over het gebruik van view heights. Hij stuurde me hier informatie over, die je kunt bekijken in ons Teams-gesprek:
+
+![Teams Gesprek](Screenschot_image.png)
+
+--- 
+
 ## Integreren
 
 ## Testen
