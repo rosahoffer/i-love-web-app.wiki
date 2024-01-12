@@ -50,11 +50,7 @@ Om het makkelijker te maken in de bouwfase maakte ik breakdownschetsen van mijn 
 
 ## Bouwen
 
-Natuurlijk, hier is de herziene tekst in Markdown met subkopjes:
-
----
-
-## Blog Website Bouwfase
+**Homepage Grid**
 
 Voor de ontwikkeling van de homepage van mijn blogwebsite moest ik gebruikmaken van een grid-layout, iets wat nieuw voor me was. Ik had altijd gewerkt met `display: flex`. Om hiermee om te gaan, ging ik op zoek op internet naar de beste aanpak. Tijdens mijn zoektocht ontdekte ik een handige website genaamd [CSS Grid Generator](https://cssgrid-generator.netlify.app/). Hier kon ik mijn homepage naar wens indelen, en de bijbehorende code werd automatisch gegenereerd.
 
@@ -88,9 +84,9 @@ _Benieuwd naar het eindresultaat? Bekijk [hier](https://i-love-web-app-gamma.ver
 
 Ik vond deze website zo handig dat ik het deelde met mijn klasgenoot, Ralph. Ik zei: "Hey, heb je dit gezien? Het werkt geweldig als je een aangepaste grid-layout wilt bouwen! Je deelt gewoon je lay-out in, en vervolgens genereert het de benodigde code. Echt handig!" Ralph vond dit ook erg nuttig en gaf me meteen een tip over het gebruik van view heights. Hij stuurde me hier informatie over, die je kunt bekijken in ons Teams-gesprek:
 
-![Teams Gesprek](Screenschot_image.png)
+<img width="700" alt="Schermafbeelding 2024-01-10 om 12 15 51" src="https://github.com/rosahoffer/i-love-web-app/assets/112861375/35b6b7f6-57e5-48e4-8343-6434c81db790">
 
---- 
+---
 
 ## Integreren
 
