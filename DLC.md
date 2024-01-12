@@ -58,17 +58,13 @@ Natuurlijk, hier is de herziene tekst in Markdown met subkopjes:
 
 Voor de ontwikkeling van de homepage van mijn blogwebsite moest ik gebruikmaken van een grid-layout, iets wat nieuw voor me was. Ik had altijd gewerkt met `display: flex`. Om hiermee om te gaan, ging ik op zoek op internet naar de beste aanpak. Tijdens mijn zoektocht ontdekte ik een handige website genaamd [CSS Grid Generator](https://cssgrid-generator.netlify.app/). Hier kon ik mijn homepage naar wens indelen, en de bijbehorende code werd automatisch gegenereerd.
 
-### Figma Ontwerp
+**Figma Ontwerp**
 
-In mijn Figma-ontwerp heb ik een grid-layout schets gemaakt. Hieronder zie je een voorbeeld:
+In mijn Figma-ontwerp heb ik een grid-layout schets gemaakt. Deze schets diende als een nuttig hulpmiddel om te begrijpen wat ik nodig had voor mijn grid-layout. Hieronder zie je een voorbeeld:
 
-![Voorbeeld](Image.png)
+<img width="700" alt="Schermafbeelding 2024-01-11 om 21 40 51" src="https://github.com/rosahoffer/i-love-web-app/assets/112861375/616537a7-6deb-4990-8953-825f0f209107">
 
-Deze schets diende als een nuttig hulpmiddel om te begrijpen wat ik nodig had voor mijn grid-layout.
-
-### HTML Code
-
-Hieronder vind je de HTML-code van mijn grid-layout:
+**CSS-code van mijn grid-layout**
 
 ```css
 .grid-contain {
@@ -84,8 +80,9 @@ Hieronder vind je de HTML-code van mijn grid-layout:
 .button-all-posts-contain { grid-area: 4 / 2 / 5 / 3; }
 .separator-contain { grid-area: 3 / 2 / 4 / 3; }
 .create-blog-button { grid-area: 1 / 2 / 3 / 3; }
+
 ```
-_Benieuwd naar het eindresultaat? Bekijk [hier](https://i-love-web-app-gamma.vercel.app/) de homepage.
+_Benieuwd naar het eindresultaat? Bekijk [hier](https://i-love-web-app-gamma.vercel.app/) de homepage_
 
 **Delen met Ralph**
 
