@@ -45,8 +45,6 @@ Om het makkelijker te maken in de bouwfase maakte ik breakdownschetsen van mijn 
 
 <img width="800" alt="Schermafbeelding 2023-11-17 om 17 13 18" src="https://github.com/rosahoffer/i-love-web-app/assets/112861375/697a50cd-c5bf-48af-96a3-d5509e53eabc">
 
-- Create a Blog breakdown:
-
 
 ## Bouwen
 
