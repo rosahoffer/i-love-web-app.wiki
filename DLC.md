@@ -90,4 +90,17 @@ Ik vond deze website zo handig dat ik het deelde met mijn klasgenoot, Ralph. Ik 
 
 ## Integreren
 
+In de integratiefase heb ik met zorgvuldige stappen en overwegingen mijn blogwebsite naar een succesvolle implementatie geleid. Hieronder de belangrijkste aspecten van dit proces:
+
+**Keuze voor Vercel**
+
+In deze fase koos ik bewust voor Vercel als het deploymentplatform voor mijn blogwebsite. De beslissing was gebaseerd op de gebruiksvriendelijke interface, snelle deployment-mogelijkheden en automatiseringsopties die Vercel biedt. Deze keuze heeft bijgedragen aan een efficiënt ontwikkelingsproces en moeiteloze updates.
+
+**Huidige Status van de Website**
+
+Op dit moment is mijn blog gemarkeerd als "Ready", wat betekent dat alle systemen naar behoren functioneren. Ik ben trots op de bereikte responsive design-implementatie, waardoor mijn blog toegankelijk is op diverse apparaten en schermformaten.
+
+<img width="800" alt="Schermafbeelding 2024-01-17 om 15 28 29" src="https://github.com/rosahoffer/i-love-web-app/assets/112861375/6877c3ac-ef7b-4b53-91a9-b35ae25b54f5">
+
+
 ## Testen
